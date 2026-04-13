@@ -1,0 +1,66 @@
+# ── Generated data & results (track directory structure, ignore contents) ────
+data/*
+!data/.gitkeep
+
+results/figures/*
+!results/figures/.gitkeep
+
+results/tables/*
+!results/tables/.gitkeep
+
+# PhysioNet raw patient files
+external/data/
+
+# figures/ is intentionally tracked (README assets) — do NOT gitignore it
+
+# PhysioNet raw patient files (large, credentialed access required)
+external/data/
+
+# Serialised model artefacts
+*.pt
+*.pth
+*.pkl
+*.h5
+*.onnx
+
+# Numpy / parquet intermediates
+*.npy
+*.npz
+*.parquet
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Editor ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+texput.log
